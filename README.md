@@ -4,7 +4,6 @@
 
 Ghost Guardian runs on a LILYGO T-Display-S3 (ESP32-S3). It watches how Wi-Fi signals bounce around a room, learns what the empty room looks like, and shows **MOTION!** on its screen the moment someone moves.
 
-![IMG_1139](https://github.com/user-attachments/assets/6a79727a-52d7-49ce-95d4-5d41af81a1b3)
 
 ---
 
@@ -95,10 +94,6 @@ Router ──Wi-Fi──► ESP32-S3 ──► CSI (64 lanes) ──► pick 12 
 ## Roadmap: outlining people with Wi-Fi
 
 The long-term goal is to go beyond yes/no motion and draw a rough outline of a person from Wi-Fi signals alone.
-
-PASTE_VIDEO_LINK_HERE
-
-> ⚠️ **This is a concept animation of the goal, not real output from the board.**
 
 Ideas being explored:
 - [ ] Several boards in one room to tell which area the movement is in
